@@ -3,4 +3,4 @@ Welcome to the frigate wiki!
 * [Video storage](Video-Storage)
 * [ROI editor](ROI-Editor)
 * [Detector](Detector)
-* [Tracking](Tracker)
+* [Tracking and Motion](Tracker)
