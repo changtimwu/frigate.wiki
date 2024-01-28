@@ -1,0 +1,1 @@
+https://github.com/changtimwu/frigate/blob/dev/frigate/http.py
