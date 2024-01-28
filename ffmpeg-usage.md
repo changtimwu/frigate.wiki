@@ -4,7 +4,7 @@
 grep -r ffmpeg `find . -name "*.py"`
 ```
 * top function: [track_camera](https://github.com/changtimwu/frigate/blob/dev/frigate/video.py#L383)
-
+* called in [app.py](https://github.com/changtimwu/frigate/blob/dev/frigate/app.py#L519)
 ## quite a lot presets
 * https://github.com/changtimwu/frigate/blob/dev/frigate/ffmpeg_presets.py
 * code clip
