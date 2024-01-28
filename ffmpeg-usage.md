@@ -26,3 +26,18 @@ import subprocess as sp
             start_new_session=True,
         )
 ```
+
+## thread
+https://github.com/changtimwu/frigate/blob/dev/frigate/video.py#L282
+```py
+        self.capture_thread = CameraCapture(
+            self.camera_name,
+            self.ffmpeg_detect_process,
+            self.frame_shape,
+            self.frame_queue,
+            self.camera_fps,
+            self.skipped_fps,
+            self.stop_event,
+        )
+```
+
