@@ -1,7 +1,7 @@
 Welcome to the frigate code analysis
 
 ## API
-* [API list]
+* [API list](api-list)
 
 ## Backend structure
 * [Video storage](Video-Storage)
