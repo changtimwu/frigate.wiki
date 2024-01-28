@@ -1,5 +1,5 @@
 Welcome to the frigate wiki!
 ## code structure
-* [video storage]()
+* [Video storage](Video-Storage)
 * [ROI editor]()
 * [Detector]()
