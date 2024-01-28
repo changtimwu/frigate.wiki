@@ -27,8 +27,8 @@ import subprocess as sp
         )
 ```
 
-## thread
-https://github.com/changtimwu/frigate/blob/dev/frigate/video.py#L282
+## threads
+* https://github.com/changtimwu/frigate/blob/dev/frigate/video.py#L282
 ```py
         self.capture_thread = CameraCapture(
             self.camera_name,
@@ -40,4 +40,14 @@ https://github.com/changtimwu/frigate/blob/dev/frigate/video.py#L282
             self.stop_event,
         )
 ```
+## two threads
+* [class CameraWatchdog(threading.Thread)](https://github.com/changtimwu/frigate/blob/dev/frigate/video.py#L146)
+* [class CameraCapture(threading.Thread)](https://github.com/changtimwu/frigate/blob/dev/frigate/video.py#L319)
+- https://github.com/changtimwu/frigate/blob/dev/frigate/video.py#L367
+```py
+import multiprocessing as mp
+...
 
+    stop_event: mp.Event,
+    region_grid_queue: mp.Queue,
+```
