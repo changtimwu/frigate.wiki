@@ -1,6 +1,9 @@
-Welcome to the frigate wiki!
-## code structure
+Welcome to the frigate code analysis
+
+## Backend structure
 * [Video storage](Video-Storage)
-* [ROI editor](ROI-Editor)
 * [Detector](Detector)
 * [Tracking and Motion](Tracker)
+
+## Frontend 
+* [ROI editor](ROI-Editor)
