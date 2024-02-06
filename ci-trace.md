@@ -38,10 +38,12 @@ the main execution of the step `Build and push amd64 standard build`
 ```
 
 ### Job `assemble_default_build`
-not sure the purpose of [this job](https://github.com/changtimwu/frigate/blob/dev/.github/workflows/ci.yml#L145)
+* [this job](https://github.com/changtimwu/frigate/blob/dev/.github/workflows/ci.yml#L145) mainly pushes to ghcr.
 
 
 ### actions references
-* both jobs passed! https://github.com/changtimwu/frigate/actions/runs/7796887193
+* action log: https://github.com/changtimwu/frigate/actions/runs/7796887193
+* package: https://github.com/changtimwu/frigate/pkgs/container/frigate/175325157?tag=ovedge-76237da-amd64
+
 
 
