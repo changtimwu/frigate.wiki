@@ -45,5 +45,10 @@ the main execution of the step `Build and push amd64 standard build`
 * action log: https://github.com/changtimwu/frigate/actions/runs/7796887193
 * package: https://github.com/changtimwu/frigate/pkgs/container/frigate/175325157?tag=ovedge-76237da-amd64
 
+### OpenVINO related in CI
+* [installing openvino](https://github.com/changtimwu/frigate/actions/runs/7796887193/job/21262397796#step:4:1755) according to [requirements-ov.txt]
+
+
+
 
 
