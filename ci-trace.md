@@ -17,7 +17,7 @@ jobs:
 ```
 
 ## Inside jobs
-### job `arm64_build`
+### Job `arm64_build`
 there are 4 steps.
 * Check out code
 * Set up QEMU and Buildx
@@ -37,7 +37,11 @@ the main execution of the step `Build and push amd64 standard build`
           cache-from: type=registry,ref=${{ steps.setup.outputs.cache-name }}-amd64
 ```
 
-### job `assemble_default_build`
+### Job `assemble_default_build`
 not sure the purpose of [this job](https://github.com/changtimwu/frigate/blob/dev/.github/workflows/ci.yml#L145)
+
+
+### actions references
+* both jobs passed! https://github.com/changtimwu/frigate/actions/runs/7796887193
 
 
