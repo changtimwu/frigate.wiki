@@ -14,3 +14,6 @@ Welcome to the frigate code analysis
 ## System
 * [FFMpeg usage](ffmpeg-usage)
 * [Thread management](thread-mgr)
+
+## SCM
+* [How CI works](ci-trace)
